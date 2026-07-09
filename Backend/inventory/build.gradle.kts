@@ -19,6 +19,8 @@ dependencies {
     implementation(libs.swagger.annotations)
     implementation(libs.jakarta.annotation.api)
     implementation(libs.jts.core)
+    implementation(libs.liquibase.mongodb)
+    implementation(libs.spring.data.mongodb)
     runtimeOnly(libs.h2)
     runtimeOnly(libs.postgresql)
 

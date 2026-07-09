@@ -1,5 +1,5 @@
 rootProject.name = "inventory-all-backend"
 
-include("inventory")
+include(":inventory")
 //include("worker")
 //include("manager")

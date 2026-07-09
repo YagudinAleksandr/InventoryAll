@@ -12,6 +12,7 @@ jakarta-xml-bind = "4.0.2"
 jsr305 = "3.0.2"
 junit-jupiter = "6.0.3"
 jts = "1.19.0"
+liquibase-mongodb = "4.28.0"
 
 [libraries]
 spring-web = { module = "org.springframework:spring-web", version.ref = "spring-web" }
@@ -40,6 +41,8 @@ lombok = { module = "org.projectlombok:lombok" }
 postgresql = { module = "org.postgresql:postgresql" }
 h2 = { module = "com.h2database:h2" }
 jts-core = { group = "org.locationtech.jts", name = "jts-core", version.ref = "jts" }
+liquibase-mongodb = { group = "org.liquibase.ext", name = "liquibase-mongodb", version.ref = "liquibase-mongodb" }
+spring-data-mongodb = { group = "org.springframework.boot", name = "spring-boot-starter-data-mongodb" }
 
 [plugins]
 openapi-generator = { id = "org.openapi.generator", version.ref = "openapi-generator" }
