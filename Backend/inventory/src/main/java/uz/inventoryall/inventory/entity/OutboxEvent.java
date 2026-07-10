@@ -1,9 +1,8 @@
 package uz.inventoryall.inventory.entity;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.PrePersist;
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
 import uz.inventoryall.inventory.entity.enums.OutboxEventStatus;
 import uz.inventoryall.inventory.entity.enums.OutboxEventType;
 
@@ -14,6 +13,10 @@ import java.util.UUID;
 /**
  * Outbox entity for events
  */
+@Getter
+@Setter
+@Entity
+@Table(name = "outbox_events")
 public class OutboxEvent extends EntityBase<UUID> {
 
     /**
