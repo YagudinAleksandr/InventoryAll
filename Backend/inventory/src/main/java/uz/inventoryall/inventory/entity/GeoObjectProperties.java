@@ -17,14 +17,9 @@ import java.util.Map;
 public class GeoObjectProperties {
     /**
      * Identification number
+     * Reference for {@link GeoObject}
      */
     @Id
-    private String id;
-
-    /**
-     * Reference key for {@link GeoObject}
-     */
-    @Field("geoObjectId")
     private String geoObjectId;
 
     /**
